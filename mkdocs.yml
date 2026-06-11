@@ -1,0 +1,71 @@
+site_name: "Arquitectura Hexagonal en Kotlin: dos microservicios desde cero"
+site_description: "Guía paso a paso para construir catalog y fx-service con arquitectura hexagonal, Kotlin, Spring Boot 4 y Feign."
+site_author: "Geovanny Mendoza"
+site_url: "https://geovannymcode.github.io/hexarch-kotlin-baqjug/"
+
+repo_name: "geovannymcode/hexarch-kotlin-baqjug"
+repo_url: "https://github.com/geovannymcode/hexarch-kotlin-baqjug"
+
+theme:
+  name: material
+  language: es
+  palette:
+    - scheme: slate
+      primary: deep orange
+      accent: teal
+      toggle:
+        icon: material/weather-night
+        name: Cambiar a modo claro
+    - scheme: default
+      primary: deep orange
+      accent: teal
+      toggle:
+        icon: material/weather-sunny
+        name: Cambiar a modo oscuro
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.tracking
+    - toc.integrate
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.code.annotate
+
+nav:
+  - Inicio: index.md
+  - Sesiones:
+      - "Sesión 0 — El problema y el setup": sesion_0.md
+      - "Sesión 1 — Spring Initializr y el dominio": sesion_1.md
+      - "Sesión 2 — Puertos, servicio y test": sesion_2.md
+      - "Sesión 3 — Adaptadores REST, JPA y Feign": sesion_3.md
+      - "Sesión 4 — Cambiar de proveedor sin tocar el negocio": sesion_4.md
+      - "Sesión 5 — La interfaz en Vaadin": sesion_5.md
+  - Referencias: referencias.md
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - attr_list
+  - md_in_html
+  - tables
+  - footnotes
+  - toc:
+      permalink: true
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/geovannymcode
+    - icon: fontawesome/brands/linkedin
+      link: https://www.linkedin.com/in/geovannycode/
